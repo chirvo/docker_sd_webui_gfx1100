@@ -1,3 +1,5 @@
+
+
 # Stable-Diffusion WebUI for AMD RADEON 7900XTX (gfx1100) 
 A set of Dockerfiles for images that support Standard Diffusion on AMD 7900XTX Cards (gfx1100)
 
@@ -32,7 +34,7 @@ $ pip3 install podman-compose
 
 - Clone this repository
 ```bash
-$ git clone https://github.com/bigchirv/docker_sd_webui_gfx1100.git
+$ git clone https://github.com/chirvo/docker_sd_webui_gfx1100.git
 ```
 - Build the images
 ```bash
